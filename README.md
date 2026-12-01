@@ -1,10 +1,20 @@
-# Hi, I'm Toka 👋
+Hi, I'm Toka Hany 👋
 
-I'm a Business Information Systems graduate interested in the intersection of **Data and AI**, with a background in Big Data, Data Engineering, and Analytics.
+🎓 Business Information Systems graduate from Tanta University (2026), interested in the intersection of Data and AI.
 
-I enjoy exploring how data can be transformed into meaningful insights and how AI can be used to build practical solutions to real-world problems.
+I have a background in Big Data, Data Engineering, and Analytics, and enjoy exploring how data can be transformed into meaningful insights and how AI can be used to build practical solutions to real-world problems.
 
-Currently, I'm expanding my knowledge in **AI and Machine Learning**, aiming to build a deeper technical understanding and develop intelligent, data-driven applications.
+Currently, I'm expanding my knowledge in AI and Machine Learning, aiming to build a deeper technical understanding and develop intelligent, data-driven applications.
+
+🎓 BIS Graduate, Tanta University (2026)
+
+🌍 Based in Egypt | Open to remote opportunities
+
+🔭 Currently exploring AI & Machine Learning and building my technical skills
+
+🎯 Aspiring AI Engineer, interested in Data-driven and intelligent applications
+
+🤝 Open to collaboration, learning, and meaningful technical projects
 
 ---
 
