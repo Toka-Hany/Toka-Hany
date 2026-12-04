@@ -14,25 +14,25 @@ Currently, I'm expanding my knowledge in AI and Machine Learning, aiming to buil
 
 ### 📊 Data Analytics & Power BI
 
-[**1. Amazon Products Performance Dashboard**](https://github.com/Toka-Hany/Amazon-Products-Dashboard)
+**1. [Amazon Products Performance Dashboard](https://github.com/Toka-Hany/Amazon-Products-Dashboard)**
 
-[![Amazon Dashboard](https://raw.githubusercontent.com/Toka-Hany/Amazon-Products-Dashboard/main/IMAGES/Screenshot%202026-12-01%20025741.png)](https://github.com/Toka-Hany/Amazon-Products-Dashboard)
+<a href="https://github.com/Toka-Hany/Amazon-Products-Dashboard"><img src="https://raw.githubusercontent.com/Toka-Hany/Amazon-Products-Dashboard/main/IMAGES/Screenshot%202026-12-01%20025741.png" width="300" alt="Amazon Dashboard"></a>
 
-[**2. Sales Performance Dashboard**](https://github.com/Toka-Hany/sales-performance-dashboard)
+**2. [Sales Performance Dashboard](https://github.com/Toka-Hany/sales-performance-dashboard)**
 
-[![Sales Dashboard](https://raw.githubusercontent.com/Toka-Hany/sales-performance-dashboard/main/images/Screenshot%202026-12-01%20024536.png)](https://github.com/Toka-Hany/sales-performance-dashboard)
+<a href="https://github.com/Toka-Hany/sales-performance-dashboard"><img src="https://raw.githubusercontent.com/Toka-Hany/sales-performance-dashboard/main/images/Screenshot%202026-12-01%20024536.png" width="300" alt="Sales Dashboard"></a>
 
-[**3. Sleep Efficiency Dashboard**](https://github.com/Toka-Hany/sleep-efficiency-dashboard)
+**3. [Sleep Efficiency Dashboard](https://github.com/Toka-Hany/sleep-efficiency-dashboard)**
 
-[![Sleep Dashboard](https://raw.githubusercontent.com/Toka-Hany/sleep-efficiency-dashboard/main/images/Screenshot%202026-12-01%20022917.png)](https://github.com/Toka-Hany/sleep-efficiency-dashboard)
+<a href="https://github.com/Toka-Hany/sleep-efficiency-dashboard"><img src="https://raw.githubusercontent.com/Toka-Hany/sleep-efficiency-dashboard/main/images/Screenshot%202026-12-01%20022917.png" width="300" alt="Sleep Dashboard"></a>
 
-[**4. Nike Sales Analysis Dashboard**](https://github.com/Toka-Hany/nike-sales-analysis-dashboard)
+**4. [Nike Sales Analysis Dashboard](https://github.com/Toka-Hany/nike-sales-analysis-dashboard)**
 
-[![Nike Dashboard](https://raw.githubusercontent.com/Toka-Hany/nike-sales-analysis-dashboard/main/images/Screenshot%202026-12-01%20022629.png)](https://github.com/Toka-Hany/nike-sales-analysis-dashboard)
+<a href="https://github.com/Toka-Hany/nike-sales-analysis-dashboard"><img src="https://raw.githubusercontent.com/Toka-Hany/nike-sales-analysis-dashboard/main/images/Screenshot%202026-12-01%20022629.png" width="300" alt="Nike Dashboard"></a>
 
-[**5. Mental Health Survey Dashboard**](https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis)
+**5. [Mental Health Survey Dashboard](https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis)**
 
-[![Mental Health Dashboard](https://raw.githubusercontent.com/Toka-Hany/s-urvey-based-mental-health-analysis/main/images/Screenshot%202026-11-29%20213920.png)](https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis)
+<a href="https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis"><img src="https://raw.githubusercontent.com/Toka-Hany/s-urvey-based-mental-health-analysis/main/images/Screenshot%202026-11-29%20213920.png" width="300" alt="Mental Health Dashboard"></a>
 
 ## 🤝 Collaborative Projects
 
