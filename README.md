@@ -14,27 +14,23 @@ Currently, I'm expanding my knowledge in AI and Machine Learning, aiming to buil
 
 ### 📊 Data Analytics & Power BI
 
-**1. Amazon Products Performance Dashboard**
+[**1. Amazon Products Performance Dashboard**](https://github.com/Toka-Hany/Amazon-Products-Dashboard)
 
 [![Amazon Dashboard](https://raw.githubusercontent.com/Toka-Hany/Amazon-Products-Dashboard/main/IMAGES/Screenshot%202026-12-01%20025741.png)](https://github.com/Toka-Hany/Amazon-Products-Dashboard)
 
-**2. Supermarket Branches Performance Dashboard**
-
-[View Repository](https://github.com/Toka-Hany/supermarket-branches-dashboard)
-
-**3. Sales Performance Dashboard**
+[**2. Sales Performance Dashboard**](https://github.com/Toka-Hany/sales-performance-dashboard)
 
 [![Sales Dashboard](https://raw.githubusercontent.com/Toka-Hany/sales-performance-dashboard/main/images/Screenshot%202026-12-01%20024536.png)](https://github.com/Toka-Hany/sales-performance-dashboard)
 
-**4. Sleep Efficiency Dashboard**
+[**3. Sleep Efficiency Dashboard**](https://github.com/Toka-Hany/sleep-efficiency-dashboard)
 
 [![Sleep Dashboard](https://raw.githubusercontent.com/Toka-Hany/sleep-efficiency-dashboard/main/images/Screenshot%202026-12-01%20022917.png)](https://github.com/Toka-Hany/sleep-efficiency-dashboard)
 
-**5. Nike Sales Analysis Dashboard**
+[**4. Nike Sales Analysis Dashboard**](https://github.com/Toka-Hany/nike-sales-analysis-dashboard)
 
 [![Nike Dashboard](https://raw.githubusercontent.com/Toka-Hany/nike-sales-analysis-dashboard/main/images/Screenshot%202026-12-01%20022629.png)](https://github.com/Toka-Hany/nike-sales-analysis-dashboard)
 
-**6. Mental Health Survey Dashboard**
+[**5. Mental Health Survey Dashboard**](https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis)
 
 [![Mental Health Dashboard](https://raw.githubusercontent.com/Toka-Hany/s-urvey-based-mental-health-analysis/main/images/Screenshot%202026-11-29%20213920.png)](https://github.com/Toka-Hany/s-urvey-based-mental-health-analysis)
 
@@ -79,4 +75,15 @@ Projects I contributed to as a team member:
 
 ### AI & Machine Learning
 
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)](https://scikit-le
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)](https://scikit-learn.org/)
+[![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logo=googlegemini&logoColor=white)](https://python.langchain.com/)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white)](https://www.trychroma.com/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toka-hany/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Toka-Hany)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tokahany94@gmail.com)
